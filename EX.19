@@ -1,0 +1,18 @@
+print("251A006 09/04/2026")
+
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = {"Name": ["A", "B", "C"], "Marks": [85, 90, 78]}
+df = pd.DataFrame(data)
+
+# Convert column names to uppercase for display
+df.columns = df.columns.str.upper()
+
+print(df.to_string(index=True).upper())
+
+plt.bar(df["NAME"], df["MARKS"])
+plt.title("MARKS GRAPH")
+plt.xlabel("STUDENTS")
+plt.ylabel("MARKS")
+plt.show()
